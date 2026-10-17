@@ -1,0 +1,6 @@
+Flights = 1..5;
+TimeSlots = 1..10;
+start_time = [1, 2, 3, 4, 5];
+end_time = [6, 7, 8, 9, 10];
+slot_capacity = [2, 3, 2, 3, 2, 3, 2, 2, 2, 2];
+

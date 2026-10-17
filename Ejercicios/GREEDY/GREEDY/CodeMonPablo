@@ -1,0 +1,21 @@
+    lista = []
+    for i, coin in enumerate(monedas, start=1):
+        lista.append((coin, i))
+    lista.sort(key=lambda x: x[0], reverse=True) # Se ordena
+
+    resultado = []
+    suma = 0
+    for i in range(len(lista)):
+        if suma == valor:
+            break
+        else:
+            suma += lista[i][0]
+            if suma > valor:
+                suma -= lista[i][0]
+            else:
+                resultado.append(lista[i][1])
+                continue
+    if suma != valor:
+        return "No es posible"
+    else:
+        return resultado

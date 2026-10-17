@@ -1,0 +1,27 @@
+    lista = []
+    for i, item in enumerate(valores, start=1):
+        partes = item.split()
+        lista.append((int(partes[0]), int(partes[1]), i))
+
+
+    lista.sort(key=lambda x: x[0],reverse=True) #Se ordena de mayor a menor
+
+
+    indices = []
+    valor = 0
+    peso = 0
+    for i in range(len(lista)):
+        if peso == capacidad:
+            break
+        else:
+            peso += lista[i][1]
+            if peso > capacidad:
+                peso -= lista[i][1]
+                continue
+            else:
+                valor += lista[i][0]
+                indices.append(lista[i][2])
+                continue
+
+
+    return valor, indices

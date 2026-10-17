@@ -1,0 +1,12 @@
+11
+A B 2
+A E 14
+A D 8
+B C 19
+B E 25
+C E 17
+C F 5
+C G 9
+D E 21
+E F 13
+F G 1

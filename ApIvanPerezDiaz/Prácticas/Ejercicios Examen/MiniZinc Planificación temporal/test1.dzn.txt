@@ -1,0 +1,8 @@
+n=4;
+k=5;
+z= 4;
+max_tiempo=20;
+tiempo=[2,4,6,3];
+programadores=[3,2,4,2];
+analistas=[2,2,2,2];
+
